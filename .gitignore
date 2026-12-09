@@ -1,0 +1,38 @@
+# DAW projects and backups
+*.logicx/
+*.logicx
+*.band/
+*.aup
+*.aup3
+
+# Audio recordings and exports (keep selected, licensed examples only)
+*.wav
+*.aif
+*.aiff
+*.mp3
+*.m4a
+*.flac
+
+# MIDI / score source files: keep private unless intentionally curated
+*.mid
+*.midi
+*.musicxml
+
+# Sample libraries and plugin content
+*.nki
+*.nicnt
+*.nkx
+*.nksf
+*.nksn
+*.wavpack
+*.sf2
+*.sfz
+*.dylib
+*.component
+
+# Private notes and local files
+PRIVATE/
+private/
+.local/
+.env
+.DS_Store
