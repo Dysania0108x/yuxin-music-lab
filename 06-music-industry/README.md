@@ -7,5 +7,3 @@
 - 投稿、创作营与合作（Pitching, Song Camps & Collaboration）
 - AI 辅助创作披露与权利核查（AI Use & Rights Review）
 - 华语及香港音乐产业研究（Mandarin and Hong Kong Music Industries）
-
-涉及规则、政策、价格、平台要求与合约时，应优先查阅最新官方条款并记录核查日期。不可把平台认证或发布数量等同于专业能力。
