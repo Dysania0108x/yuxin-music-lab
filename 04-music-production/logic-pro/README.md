@@ -1,15 +1,9 @@
-# Logic Pro 实践记录｜Logic Pro Practice
+# Logic Pro
 
-此处记录基于实际 Logic Pro 界面完成的操作。操作说明应注明 Logic 版本、窗口/编辑器、选中对象和关键参数；不确定的菜单名称或快捷键需先核实。
+这里主要记自己在 Logic Pro 里实际用到的操作。遇到不熟悉的功能，就把界面位置、操作过程和容易弄错的地方记下来，之后做编曲时方便查。
 
-## Current practice areas
-- Project and track organization
-- MIDI Region / Piano Roll / Event List
-- Note Position, Length, Velocity
-- CC11 Expression and track automation
-- Software Instrument and AU plug-in loading
-- Arrangement: Piano, Cello and Violin
-- Mixing: track level, EQ and dynamics
+快捷键单独整理在 [Logic Pro 常用快捷键速查表（Mac）](logic-pro-shortcuts-mac.md)。目前先以 Mac 默认键位为主；如果某个快捷键和自己电脑上的设置不一样，还是以 Logic Pro 的 Key Commands 为准。
 
-## Important workflow rule
-一次练习尽量只改变一个主要变量，并在修改前保存可回退版本。记录独奏与合奏听感，不只凭波形外观作判断。
+最近常用的部分包括 MIDI Region、Piano Roll、Event List、Note Position / Length / Velocity、CC11 Expression、音源加载，以及 Piano、Cello 和 Violin 的编配。
+
+实际操作时尽量一次只改一个主要变量，修改前先保存或复制一份 Region。这样试听之后，才知道变化到底来自音高、时值、力度，还是音源本身。
