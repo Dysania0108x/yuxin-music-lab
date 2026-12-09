@@ -49,4 +49,3 @@ This is my personal notebook for learning music and documenting creative practic
 - [PROGRESS.md](PROGRESS.md)：最近学到哪里，以及还有哪些问题没弄清楚。
 - [CHANGELOG.md](CHANGELOG.md)：仓库结构和重要修改记录。
 - [resources](resources/)：外部资料索引。
-- [CONTRIBUTING.md](CONTRIBUTING.md)：我给自己定的简单记笔记习惯。
