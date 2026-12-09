@@ -1,49 +1,46 @@
 # yuxin-music-lab
 
-**我的音乐学习笔记与创作实验｜Music Notes & Creative Practice**
+我的音乐学习笔记和创作记录。
 
-这里主要放我学音乐时做的笔记，以及自己在作曲、编曲和制作过程中遇到的问题。
+我想把学音乐时遇到的问题、自己的理解，以及在作曲、编曲和制作里试过的东西慢慢放在这里。很多内容不一定一开始就弄得很明白，有些只是某次听歌时的发现，有些是我在 Logic 里反复修改后才想通一点。之后有新的理解，也会回来改。
 
-我不打算把它做成一本从头到尾都很标准的音乐教材。很多东西对我来说也是边学边理解：有时先听出哪里不对，再回头找原因；有时在Logic里试了几个版本，才慢慢知道自己想要什么。所以这里会有整理过的知识，也会保留一些还没想明白的问题和失败的尝试。
+主要用中文写，常见的英文音乐术语和软件里的参数名称会保留。这样自己以后查起来方便，也不用把每个术语硬翻译成中文。
 
-内容以中文为主，常用的英文术语会保留，比如Voice Leading、Legato、Velocity、Expression、Voicing。软件里的菜单和参数也尽量沿用实际界面名称，方便之后查找。
+This is my personal notebook for learning music and documenting my own listening, songwriting, arrangement and production practice.
 
-This is my personal notebook for learning music and documenting creative practice —— from music theory and songwriting to arrangement, sound design, recording, and music production.
+## 这里会放什么
 
-## 我大概会记录什么｜What I Keep Here
-
-| 目录 | 主要内容 |
+| 目录 | 内容 |
 |---|---|
-| [01-music-theory](01-music-theory/) | 乐理、和弦、和声、节奏、曲式，以及听歌时逐渐理解的东西 |
+| [01-music-theory](01-music-theory/) | 乐理、和弦、和声、节奏、曲式和听音练习 |
 | [02-composition](02-composition/) | 旋律、动机、Hook、歌曲结构、作曲和填词 |
-| [03-vocals-and-lyrics](03-vocals-and-lyrics/) | 唱歌、粤语发音、咬字、协音和歌词表达 |
+| [03-vocals-and-lyrics](03-vocals-and-lyrics/) | 演唱、粤语发音、咬字、协音和歌词表达 |
 | [04-music-production](04-music-production/) | Logic Pro、MIDI、音源、编曲、录音、混音和声音设计 |
-| [05-creative-journal](05-creative-journal/) | 实际创作时的尝试、修改、试听感受和复盘 |
-| [06-music-industry](06-music-industry/) | 音乐发行、版权、投稿、合作，以及行业相关资料 |
-| [resources](resources/) | 书、论文、官方文档、教程、插件和音源链接 |
+| [listening-notes](listening-notes/) | 听歌时对歌词、旋律、和声、音轨和编曲的理解 |
+| [05-creative-journal](05-creative-journal/) | 自己写歌、改旋律、试编曲时的过程和想法 |
+| [06-music-industry](06-music-industry/) | 发行、版权、投稿、合作和行业资料 |
+| [resources](resources/) | 书、论文、教程、官方文档、插件和音源链接 |
 
-## 我怎么记笔记｜How I Take Notes
+听歌分析会和作词、作曲、编曲放在一起看。比如听一首歌时，我可能先是被某一句歌词打动，后来才开始注意旋律为什么这样走、低音怎样支撑、弦乐什么时候进来，或者某条音轨在整首歌里到底起什么作用。这些不只是听后感，也是我学习写词和编曲的参考。
 
-我希望笔记尽量从实际问题出发。比如：为什么这个和弦听起来不舒服？为什么加了一个音反而更突兀？为什么独奏时能听到 Cello 的动态，放回合奏里却不明显？
+## 我怎么记
 
-遇到这类问题时，我会先记下当时的想法和操作，再写试听结果，以及目前能得出的结论。还没验证的内容就先标成疑问，不为了让笔记完整而硬写一个答案。
+尽量用自己的话写，不把笔记写成教科书。听到什么、当时怎么想、试过什么、最后为什么保留或删掉，都可以记下来。专业概念如果还没弄清楚，就先标出来，之后再查证。
 
-专业概念会尽量用自己的话解释。遇到软件版本、音源兼容性、价格或授权问题，则另外查官方资料，并记下核查时间。
+有些分析会有时间点、音轨截图、简短音频对比或自己的 MIDI 练习。事实和个人判断会分开写：听得到或资料能核对的内容就注明依据；对歌词、情绪和编曲意图的理解，则明确写成自己的看法。
 
-## 最近在学什么｜Currently Learning
+## 最近在做的事
 
-最近主要在用Logic Pro做MIDI和编曲练习。一边熟悉Piano Roll、Event List、Velocity、CC和Automation，一边尝试把一条比较单薄的钢琴旋律编得更完整，也在研究Cello和Violin应该什么时候进入、什么时候退出。
+最近主要在用 Logic Pro 做 MIDI 和编曲练习，也在研究钢琴、Cello 和 Violin 怎么互相配合。另一条线是从喜欢的歌曲开始听和分析，再把听到的写法转化成自己的作词、旋律和编曲练习。
 
-乐理方面继续巩固自然大调、音程、基本和声与终止感。之后也会把粤语演唱、填词、人声录音和其他曲风的探索慢慢记进来。
+## 关于公开内容
 
-## 关于公开内容｜A Note on Privacy
+这个仓库是 Public。我希望能留下真实的学习和创作过程，所以不把“尚未发表”一概当成不能公开。草稿片段、MIDI 练习、乐谱、音轨分析、修改前后对比，只要我愿意公开并且有权分享，都可以放进来。
 
-这个仓库是Public，所以只放适合公开的笔记、技术心得、资源链接和经过筛选的实验记录。
-
-未发表歌曲的完整歌词、旋律、MIDI、Logic 工程、原始录音和 Demo，我会放在私人档案或本地备份里。商业音源、采样库、课程和书籍也不会把原文件上传到这里。
+完整作品工程、原始录音或暂时不想公开的内容，则另外保存。商业音源、采样库、课程和书籍不会把未经许可的原文件上传到这里。GitHub 会保留提交历史，私人内容不要先传上来再指望删除。
 
 ## 进度和资料
 
-- [PROGRESS.md](PROGRESS.md)：最近学到哪里，以及还有哪些问题没弄清楚。
-- [CHANGELOG.md](CHANGELOG.md)：仓库结构和重要修改记录。
+- [PROGRESS.md](PROGRESS.md)：最近学到哪里、哪些还没弄清楚。
+- [CHANGELOG.md](CHANGELOG.md)：简单记一下仓库有什么变化。
 - [resources](resources/)：外部资料索引。
