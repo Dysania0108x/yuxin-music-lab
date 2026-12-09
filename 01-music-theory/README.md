@@ -1,6 +1,6 @@
 # 01｜音乐理论与听音训练｜Music Theory & Ear Training
 
-本模块建立可用于聆听、分析、作曲与编曲的音乐理论基础。
+用于辨听、分析、作曲与编曲的音乐理论基础。
 
 ## Topics
 - 音高、节奏、拍号与记谱（Pitch, Rhythm, Meter & Notation）
@@ -13,4 +13,4 @@
 - 视唱、听写与听觉分析（Sight-Singing, Dictation & Aural Analysis）
 
 ## Learning rule
-理论结论尽量配合听觉辨认、键盘/MIDI 实验或真实作品片段。对尚未核实的调性、和弦或节拍，不以自动转谱结果直接定论。
+理论结论配合听觉辨认、键盘/MIDI 实验或真实作品片段。
