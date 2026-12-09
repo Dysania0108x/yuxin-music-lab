@@ -8,7 +8,7 @@
 
 内容以中文为主，常用的英文术语会保留，比如Voice Leading、Legato、Velocity、Expression、Voicing。软件里的菜单和参数也尽量沿用实际界面名称，方便之后查找。
 
-This is my personal notebook for learning music and documenting creative practice — from music theory and songwriting to arrangement, sound design, recording, and music production.
+This is my personal notebook for learning music and documenting creative practice —— from music theory and songwriting to arrangement, sound design, recording, and music production.
 
 ## 我大概会记录什么｜What I Keep Here
 
