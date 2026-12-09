@@ -1,69 +1,52 @@
 # yuxin-music-lab
 
-**个人音乐研究与创作实践档案｜Personal Music Research & Creative Practice**
+**我的音乐学习笔记与创作实验｜Music Notes & Creative Practice**
 
-这是一个持续更新的个人音乐知识库与创作研究档案。以中文记录理解、实践与反思，保留必要的 English musical terminology，避免为了双语而重复翻译整篇内容。
+这里主要放我学音乐时做的笔记，以及自己在作曲、编曲和制作过程中遇到的问题。
 
-This repository documents my ongoing study and practice in music theory, songwriting, composition, arrangement, sound design, recording, mixing, and music production.
+我不打算把它做成一本从头到尾都很标准的音乐教材。很多东西对我来说也是边学边理解：有时先听出哪里不对，再回头找原因；有时在 Logic 里试了几个版本，才慢慢知道自己想要什么。所以这里会有整理过的知识，也会保留一些还没想明白的问题和失败的尝试。
 
-## 项目原则｜Project Principles
+内容以中文为主，常用的英文术语会保留，比如 Voice Leading、Legato、Velocity、Expression、Voicing。软件里的菜单和参数也尽量沿用实际界面名称，方便之后查找。
 
-- **中文为主，英文术语并行**：概念第一次出现时可附英文名称；后续优先使用统一术语。
-- **以实践建立理解**：记录的不只是定义，也包括听辨、实验、制作过程、失败案例与修订理由。
-- **区分事实、判断与实验**：注明资料来源、个人观察和仍待验证的问题，不把一次试听结论写成普遍规律。
-- **工具服务于音乐**：Logic Pro、Kontakt、MIDI 与插件是实现手段，不替代音乐判断。
-- **尊重作品与权利**：不上传未经授权的采样库、商业音源、第三方课程材料，也不公开未发表作品的完整旋律、歌词、MIDI 或工程文件。
+This is my personal notebook for learning music and documenting creative practice — from music theory and songwriting to arrangement, sound design, recording, and music production.
 
-## 知识结构｜Knowledge Map
+## 我大概会记录什么｜What I Keep Here
 
-| 目录 | 内容 |
+| 目录 | 主要内容 |
 |---|---|
-| [01-music-theory](01-music-theory/) | 基础乐理、音程、调式、和弦、和声、节奏、曲式与听音 |
-| [02-composition](02-composition/) | 旋律、动机、Hook、歌曲结构、作曲与填词方法 |
-| [03-vocals-and-lyrics](03-vocals-and-lyrics/) | 声乐表达、粤语语音、咬字、协音与歌词语言 |
-| [04-music-production](04-music-production/) | DAW、Logic Pro、MIDI、音源、编曲、录音、混音与声音设计 |
-| [05-creative-journal](05-creative-journal/) | 创作实验、版本比较、审美判断、复盘与学习记录 |
-| [06-music-industry](06-music-industry/) | 音乐产业、发行、版权、投稿、合作与职业发展 |
-| [resources](resources/) | 书籍、论文、官方文档、教程、插件与音源资源索引 |
+| [01-music-theory](01-music-theory/) | 乐理、和弦、和声、节奏、曲式，以及听歌时逐渐理解的东西 |
+| [02-composition](02-composition/) | 旋律、动机、Hook、歌曲结构、作曲和填词 |
+| [03-vocals-and-lyrics](03-vocals-and-lyrics/) | 唱歌、粤语发音、咬字、协音和歌词表达 |
+| [04-music-production](04-music-production/) | Logic Pro、MIDI、音源、编曲、录音、混音和声音设计 |
+| [05-creative-journal](05-creative-journal/) | 实际创作时的尝试、修改、试听感受和复盘 |
+| [06-music-industry](06-music-industry/) | 音乐发行、版权、投稿、合作，以及行业相关资料 |
+| [resources](resources/) | 书、论文、官方文档、教程、插件和音源链接 |
 
-## 学习方法｜How I Work
+## 我怎么记笔记｜How I Take Notes
 
-**Concept → Demonstration → Independent Practice → Listening Review → Revision → Reflection**
+我希望笔记尽量从实际问题出发。比如：为什么这个和弦听起来不舒服？为什么加了一个音反而更突兀？为什么独奏时能听到 Cello 的动态，放回合奏里却不明显？
 
-每个主题尽量记录：
-1. 学习目标与先备知识；
-2. 核心概念及准确术语；
-3. 实际操作或听觉实验；
-4. 结果、限制与个人判断；
-5. 尚未解决的问题和下一步。
+遇到这类问题时，我会先记下当时的想法和操作，再写试听结果，以及目前能得出的结论。还没验证的内容就先标成疑问，不为了让笔记完整而硬写一个答案。
 
-## 当前工作重点｜Current Focus
+专业概念会尽量用自己的话解释。遇到软件版本、音源兼容性、价格或授权问题，则另外查官方资料，并记下核查时间。
 
-- Music Theory & Ear Training：巩固自然大调、音程、基本和弦与终止感。
-- Songwriting & Arrangement：以实际旋律为基础研究装饰音、双音、局部和弦、Bass Line 与 Call and Response。
-- Logic Pro & MIDI：建立 MIDI 编辑、Velocity、Expression/CC、音源加载和编曲工作流。
-- String Instruments：比较 Violin、Cello 的采样与物理建模音源，研究 Legato、Articulation、Dynamics 与 Vibrato。
+## 最近在学什么｜Currently Learning
 
-## 公开范围与隐私｜Public Scope
+最近主要在用 Logic Pro 做 MIDI 和编曲练习。一边熟悉 Piano Roll、Event List、Velocity、CC 和 Automation，一边尝试把一条比较单薄的钢琴旋律编得更完整，也在研究 Cello 和 Violin 应该什么时候进入、什么时候退出。
 
-本仓库为 Public，公开经过整理的学习笔记、技术心得、资源链接和精选实验结论。
+乐理方面继续巩固自然大调、音程、基本和声与终止感。之后也会把粤语演唱、填词、人声录音和其他曲风的探索慢慢记进来。
 
-以下内容默认保存在私人档案或本地备份，不直接提交到本仓库：
-- 未发表作品的完整歌词、旋律、MIDI 与 DAW 工程；
-- 原始人声录音、未公开 Demo 和完整伴奏；
-- 个人授权、账号、购买凭证及其他隐私信息；
-- 未获授权的商业音源、采样、课程和书籍文件。
+## 关于公开内容｜A Note on Privacy
 
-删除公开文件并不一定能清除 Git 历史，因此敏感内容从一开始就不应进入 Public Repository。
+这个仓库是 Public，所以只放适合公开的笔记、技术心得、资源链接和经过筛选的实验记录。
 
-## 参考资料与致谢｜References
+未发表歌曲的完整歌词、旋律、MIDI、Logic 工程、原始录音和 Demo，我会放在私人档案或本地备份里。商业音源、采样库、课程和书籍也不会把原文件上传到这里。
 
-外部资料会在对应笔记中标明作者、标题、链接、访问日期及适用范围。引用他人内容时尽量采用摘要和自己的理解，不整篇复制第三方教材。
+需要特别留意：GitHub 会保留提交历史。文件即使后来删除，也不代表历史版本里的内容就彻底消失，所以私人素材一开始就不应该提交到公开仓库。
 
-## 学习进度｜Learning Progress
+## 进度和资料
 
-查看 [PROGRESS.md](PROGRESS.md) 了解当前阶段、模块状态与下一步。外部学习资料见 [resources/external-learning-materials.md](resources/external-learning-materials.md)。
-
-## 更新记录｜Updates
-
-查看 [CHANGELOG.md](CHANGELOG.md) 了解仓库结构与重要内容的更新。
+- [PROGRESS.md](PROGRESS.md)：最近学到哪里，以及还有哪些问题没弄清楚。
+- [CHANGELOG.md](CHANGELOG.md)：仓库结构和重要修改记录。
+- [resources](resources/)：外部资料索引。
+- [CONTRIBUTING.md](CONTRIBUTING.md)：我给自己定的简单记笔记习惯。
