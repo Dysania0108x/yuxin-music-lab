@@ -1,14 +1,7 @@
-# 02｜作曲与歌曲创作｜Composition & Songwriting
+# 作曲和写歌｜Composition & Songwriting
 
-## Topics
-- 旋律动机与发展（Motif Development）
-- 乐句、呼吸与旋律轮廓（Phrasing & Contour）
-- Hook 与记忆点（Hooks）
-- 歌曲结构与情绪发展（Song Form & Dramatic Arc）
-- 和弦与旋律关系（Melody–Harmony Relationship）
-- 旋律装饰、经过音与倚音（Embellishment, Passing Notes & Appoggiaturas）
-- 双音、和弦式旋律与键盘织体（Double Notes, Chordal Melody & Keyboard Texture）
-- 国语、粤语及其他语言的可唱性（Prosody & Singability）
+这里记自己写旋律、发展动机、安排乐句和填词时遇到的问题。比如一段旋律为什么唱起来不顺，副歌怎样和主歌拉开区别，或者歌词的重音和旋律是不是合得上。
 
-## Practice
-每次创作记录原始构想、迭代版本、做出修改的原因，以及试听后仍未解决的问题。公开仓库只放经过筛选的分析，不默认公开完整未发表作品。
+我也会把听歌时发现的写法带到这里来。听歌分析单独放在 [listening-notes](../listening-notes/)，但它和作曲不是分开的：分析一首歌时注意到的旋律走向、歌词表达、句尾处理或段落发展，都可以变成自己的练习。重点是学它的方法，不是照搬原曲的音符和句子。
+
+写作时先保留原来的想法和修改过程。还没确定的旋律、歌词或和声，不需要急着整理成“正确答案”。
