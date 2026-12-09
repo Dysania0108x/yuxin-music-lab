@@ -1,34 +1,7 @@
-# 05｜创作日志与实验｜Creative Journal
+# 创作记录
 
-本目录记录实际创作中出现的问题、尝试过的方案、试听结果和修改理由。
+这里记自己的东西：写旋律、改歌词、试和弦，或者在 Logic 里反复折腾某个段落时，为什么会这样改。
 
-## Suggested entry template
+有些记录可能只有几段话，也有些会把几个版本放在一起比较。重点不是证明每次修改都成功，而是以后回头还能看懂：当时遇到什么问题，试过什么，为什么留下这个版本，哪些地方后来又推翻了。
 
-```markdown
-# 标题｜Title
-
-- Date：
-- Project / Session：
-- Type：Practice Log / Experiment / Reflection
-- Status：Draft / Tested / Retained / Rejected
-
-## Context｜背景
-这次遇到的音乐问题是什么？
-
-## Hypothesis｜初步判断
-为什么认为某种处理可能有效？
-
-## Experiment｜实验
-记录具体音符、时值、Velocity、CC、音源、插件与工程位置。
-
-## Observation｜听觉观察
-记录独奏、合奏和不同监听条件下的结果。
-
-## Decision｜当前决定
-保留、修改、撤销，还是暂时搁置？说明原因。
-
-## Open Questions｜待验证问题
-下一次要检查什么？
-```
-
-不要为了让记录看起来成功而删掉失败实验。失败和撤销也是可复用的学习证据。
+听歌时的分析放在 [listening-notes](../listening-notes/)。如果某个写法后来变成自己的歌词、旋律或编曲实验，就在这里接着记录。
