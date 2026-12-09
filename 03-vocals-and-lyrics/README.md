@@ -8,4 +8,3 @@
 - 普通话及其他语言的歌词可唱性（Prosody & Singability）
 - 人声录音、修音与编辑（Vocal Recording & Editing）
 
-学习记录应区分语言发音训练、演唱技术和音频处理，避免把录音效果误认为发音本身的改善。
