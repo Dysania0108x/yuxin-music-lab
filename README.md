@@ -60,6 +60,10 @@ This repository documents my ongoing study and practice in music theory, songwri
 
 外部资料会在对应笔记中标明作者、标题、链接、访问日期及适用范围。引用他人内容时尽量采用摘要和自己的理解，不整篇复制第三方教材。
 
+## 学习进度｜Learning Progress
+
+查看 [PROGRESS.md](PROGRESS.md) 了解当前阶段、模块状态与下一步。外部学习资料见 [resources/external-learning-materials.md](resources/external-learning-materials.md)。
+
 ## 更新记录｜Updates
 
 查看 [CHANGELOG.md](CHANGELOG.md) 了解仓库结构与重要内容的更新。
