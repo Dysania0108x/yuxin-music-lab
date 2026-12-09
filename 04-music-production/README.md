@@ -1,19 +1,9 @@
-# 04｜编曲、制作与声音设计｜Arrangement, Production & Sound Design
+# 编曲、制作和声音设计｜Arrangement & Music Production
 
-## Topics
-- DAW Workflow：Logic Pro、工程管理与信号流
-- MIDI：Note On/Off、Position、Length、Velocity、CC、Automation
-- Virtual Instruments：Sampler、Kontakt、AU 插件与音源管理
-- Keyboard Writing：Voicing、Arpeggiation、Ornamentation、Fills
-- String Writing：Violin、Viola、Cello、Bass；Range、Articulation、Legato、Dynamics
-- Arrangement：Bass Line、Countermelody、Call and Response、Texture
-- Sound Design：Oscillator、Filter、Envelope、LFO、Synthesis
-- Recording：Microphone、Gain Staging、Monitoring
-- Mixing：EQ、Compression、Reverb、Automation、Stereo Field
-- Mastering：Loudness、True Peak、Delivery
+这里主要记我在 Logic Pro 里实际做过的东西：MIDI 怎么写、音源怎么选、不同乐器怎么分工、录音和混音时遇到什么问题。软件操作会尽量按我实际使用的版本记录，菜单名称和参数保留英文，免得之后找不到。
 
-## Current DAW
-Logic Pro is the primary DAW for this learning project. Menu labels and操作步骤必须以用户当前安装版本和实际界面为准。
+最近比较常做的是钢琴、Cello 和 Violin 的编配。对我来说，编曲不只是给旋律加更多乐器，还要想清楚每个声部为什么在这里出现、它是支撑还是回应，以及什么时候应该留空。
 
-## MIDI principle
-MIDI is performance/control data, not audio. The instrument plugin or sampler generates the sound. The same MIDI performance can sound substantially different through different instruments and articulations.
+听歌时的音轨分析放在 [listening-notes](../listening-notes/)。如果分析里发现某种低音写法、弦乐进入方式或织体变化值得研究，就可以在这里做 MIDI 重现或自己的编曲实验。
+
+MIDI 本身只是演奏信息，不是声音。同一段 MIDI 换一个音源，起音、动态、连奏和音色都可能不同，所以记录编曲时，也要写清楚当时用的音源和控制方式。
