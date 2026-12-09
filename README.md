@@ -1,14 +1,10 @@
 # yuxin-music-lab
 
-我的音乐学习笔记和创作记录。
+我的个人音乐学习笔记和创作记录。
 
-我想把学音乐时遇到的问题、自己的理解，以及在作曲、编曲和制作里试过的东西慢慢放在这里。很多内容不一定一开始就弄得很明白，有些只是某次听歌时的发现，有些是我在 Logic 里反复修改后才想通一点。之后有新的理解，也会回来改。
+This is my personal notebook for learning music and documenting my own listening, songwriting, arrangement and production practice.<br><br>
 
-主要用中文写，常见的英文音乐术语和软件里的参数名称会保留。这样自己以后查起来方便，也不用把每个术语硬翻译成中文。
-
-This is my personal notebook for learning music and documenting my own listening, songwriting, arrangement and production practice.
-
-## 这里会放什么
+**结构**
 
 | 目录 | 内容 |
 |---|---|
@@ -20,27 +16,20 @@ This is my personal notebook for learning music and documenting my own listening
 | [05-creative-journal](05-creative-journal/) | 自己写歌、改旋律、试编曲时的过程和想法 |
 | [06-music-industry](06-music-industry/) | 发行、版权、投稿、合作和行业资料 |
 | [resources](resources/) | 书、论文、教程、官方文档、插件和音源链接 |
+<br>
 
-听歌分析会和作词、作曲、编曲放在一起看。比如听一首歌时，我可能先是被某一句歌词打动，后来才开始注意旋律为什么这样走、低音怎样支撑、弦乐什么时候进来，或者某条音轨在整首歌里到底起什么作用。这些不只是听后感，也是我学习写词和编曲的参考。
+**最近在做**
 
-## 我怎么记
+最近主要在用 Logic Pro 做 MIDI 和编曲练习，也在研究钢琴、Cello 和 Violin 怎么互相配合。另一条线是从喜欢的歌曲开始听和分析，再把听到的写法转化成自己的作词、旋律和编曲练习。<br><br>
 
-尽量用自己的话写，不把笔记写成教科书。听到什么、当时怎么想、试过什么、最后为什么保留或删掉，都可以记下来。专业概念如果还没弄清楚，就先标出来，之后再查证。
+**关于内容**
 
-有些分析会有时间点、音轨截图、简短音频对比或自己的 MIDI 练习。事实和个人判断会分开写：听得到或资料能核对的内容就注明依据；对歌词、情绪和编曲意图的理解，则明确写成自己的看法。
+我希望能留下真实的学习和创作过程，所以会放上草稿片段、MIDI 练习、乐谱、音轨分析、修改前后对比。听到什么、当时怎么想、试过什么、最后为什么保留或删掉，都会记下来。
 
-## 最近在做的事
+完整作品工程、原始录音或暂时不想公开的内容，会另外保存。商业音源、采样库、课程和书籍不会把未经许可的原文件上传到这里。<br><br>
 
-最近主要在用 Logic Pro 做 MIDI 和编曲练习，也在研究钢琴、Cello 和 Violin 怎么互相配合。另一条线是从喜欢的歌曲开始听和分析，再把听到的写法转化成自己的作词、旋律和编曲练习。
-
-## 关于公开内容
-
-这个仓库是 Public。我希望能留下真实的学习和创作过程，所以不把“尚未发表”一概当成不能公开。草稿片段、MIDI 练习、乐谱、音轨分析、修改前后对比，只要我愿意公开并且有权分享，都可以放进来。
-
-完整作品工程、原始录音或暂时不想公开的内容，则另外保存。商业音源、采样库、课程和书籍不会把未经许可的原文件上传到这里。GitHub 会保留提交历史，私人内容不要先传上来再指望删除。
-
-## 进度和资料
+**进度和资料**
 
 - [PROGRESS.md](PROGRESS.md)：最近学到哪里、哪些还没弄清楚。
-- [CHANGELOG.md](CHANGELOG.md)：简单记一下仓库有什么变化。
+- [CHANGELOG.md](CHANGELOG.md)：简单记一下仓库的变化。
 - [resources](resources/)：外部资料索引。
