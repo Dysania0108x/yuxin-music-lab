@@ -15,6 +15,7 @@ This is my personal notebook for learning music and documenting my own listening
 | [listening-notes](listening-notes/) | 听歌时对歌词、旋律、和声、音轨和编曲的理解 |
 | [05-creative-journal](05-creative-journal/) | 自己写歌、改旋律、试编曲时的过程和想法 |
 | [06-music-industry](06-music-industry/) | 发行、版权、投稿、合作和行业资料 |
+| [07-aesthetic-listening](07-aesthetic-listening/) | 日常聆聽、音樂風格辨識與審美訓練 |
 | [resources](resources/) | 书、论文、教程、官方文档、插件和音源链接 |
 <br>
 
